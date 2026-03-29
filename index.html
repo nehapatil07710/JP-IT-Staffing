@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>JPIT Staffing — IT Talent · Software · Digital Growth</title>
+<meta name="description" content="JPIT Staffing delivers elite IT recruitment, custom software development, digital marketing, cybersecurity and BPO services worldwide."/>
+<meta name="keywords" content="IT staffing, software development, digital marketing, cybersecurity, cloud, BPO, recruitment, SEO"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',sans-serif;background:#FAFAF8;color:#1A1A2E;overflow-x:hidden;line-height:1.7}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:inherit;border:none;outline:none}
+::selection{background:rgba(255,107,43,.15);color:#E85520}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:#f0f0ed}
+::-webkit-scrollbar-thumb{background:#FF6B2B;border-radius:2px}
+ 
+:root{
+  --brand:#FF6B2B;--brand-dark:#E85520;--brand-light:#FFF0E8;
+  --blue:#1A1A2E;--blue2:#2D2D4A;--mid:#5A5A7A;--muted:#9898B0;
+  --pale:#F0F0F8;--white:#FFFFFF;--cream:#FAFAF8;
+  --border:#E8E8F0;--border2:#D0D0E0;
+  --success:#10B981;--gold:#F5A623;
+  --font-h:'Bricolage Grotesque',sans-serif;
+  --font-b:'Instrument Sans',sans-serif;
+  --r:20px;--shadow:0 4px 24px rgba(26,26,46,.08);
+  --shadow-lg:0 20px 60px rgba(26,26,46,.15);
+  --shadow-brand:0 8px 32px rgba(255,107,43,.25);
+}
+ 
+.container{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.sec{padding:clamp(72px,10vw,120px) 0}
+.sec-sm{padding:clamp(40px,6vw,72px) 0}
+ 
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 16px 6px 8px;border-radius:50px;background:var(--brand-light);border:1.5px solid rgba(255,107,43,.2);font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brand);margin-bottom:20px}
+.ey-dot{width:22px;height:22px;border-radius:50%;background:var(--brand);display:flex;align-items:center;justify-content:center;font-size:.55rem;color:white;font-weight:800}
+ 
+.sh{text-align:center;margin-bottom:clamp(48px,6vw,80px)}
+.sh h2{font-family:var(--font-h);font-size:clamp(2rem,4vw,3.4rem);font-weight:800;color:var(--blue);line-height:1.1;margin-bottom:16px;letter-spacing:-.02em}
+.sh p{font-size:clamp(.95rem,1.5vw,1.1rem);color:var(--mid);max-width:560px;margin:0 auto}
+ 
+.mark-fill{background:linear-gradient(120deg,var(--brand),#FF8F5A);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.underline-mark{position:relative;display:inline-block}
+.underline-mark::after{content:'';position:absolute;bottom:2px;left:0;right:0;height:8px;background:rgba(255,107,43,.18);z-index:-1;border-radius:2px}
+ 
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:50px;font-weight:600;font-size:.9rem;transition:all .3s cubic-bezier(.34,1.56,.64,1)}
+.btn-brand{background:var(--brand);color:white;box-shadow:var(--shadow-brand)}
+.btn-brand:hover{background:var(--brand-dark);transform:translateY(-3px) scale(1.02);box-shadow:0 16px 48px rgba(255,107,43,.4)}
+.btn-dark{background:var(--blue);color:white;box-shadow:0 8px 24px rgba(26,26,46,.2)}
+.btn-dark:hover{background:var(--blue2);transform:translateY(-3px)}
+.btn-outline{border:2px solid var(--border2);color:var(--blue);background:transparent}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn-white{background:white;color:var(--brand);font-weight:700;box-shadow:0 4px 20px rgba(0,0,0,.15)}
+.btn-white:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,0,0,.2)}
+.btn-lg{padding:17px 36px;font-size:1rem}
+.btn-sm{padding:10px 20px;font-size:.82rem}
+.ai{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;background:rgba(255,255,255,.25);border-radius:50%;font-size:.7rem;transition:transform .3s}
+.btn:hover .ai{transform:translateX(3px)}
+ 
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 0;transition:all .4s}
+#nav.sc{background:rgba(250,250,248,.93);backdrop-filter:blur(24px);padding:12px 0;border-bottom:1px solid var(--border);box-shadow:0 4px 32px rgba(26,26,46,.06)}
+.ni{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.lb{width:42px;height:42px;background:var(--blue);border-radius:14px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.lb::before{content:'';position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(255,107,43,.7) 60deg,transparent 120deg);animation:spin 3s linear infinite}
+.lbi{position:absolute;inset:2px;background:var(--blue);border-radius:11px;display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-weight:800;font-size:.9rem;color:white}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lt{font-family:var(--font-h);font-weight:800;font-size:1.3rem;color:var(--blue);letter-spacing:-.02em}
+.lt span{color:var(--brand)}
+.lt small{font-size:.62rem;color:var(--muted);font-weight:500;letter-spacing:.05em;display:block;margin-top:-4px}
+.nl{display:flex;align-items:center;gap:2px;list-style:none}
+.nl a{padding:8px 14px;border-radius:10px;font-size:.88rem;font-weight:500;color:var(--mid);transition:all .2s}
+.nl a:hover,.nl a.active{color:var(--blue);background:var(--pale)}
+.nl a.active{color:var(--brand);background:var(--brand-light)}
+.na{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.burg{display:none;width:40px;height:40px;border-radius:10px;background:var(--pale);border:1.5px solid var(--border);flex-direction:column;align-items:center;justify-content:center;gap:5px;flex-shrink:0}
+.burg span{width:18px;height:2px;background:var(--blue);border-radius:1px;transition:all .3s;display:block}
+.burg.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burg.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+.burg.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob{display:none;position:fixed;inset:0;z-index:999;background:white;padding:88px 28px 40px;flex-direction:column;gap:8px;overflow-y:auto}
+.mob.open{display:flex}
+.mob a{padding:14px 18px;border-radius:14px;font-size:1rem;font-weight:600;color:var(--blue);border:1.5px solid var(--border);transition:all .2s}
+.mob a:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light)}
+ 
+/* HERO */
+#hero{min-height:100svh;padding-top:90px;display:flex;align-items:center;position:relative;overflow:hidden}
+.hc{position:absolute;inset:0;z-index:0}
+.gc{position:absolute;border-radius:50%;border:1.5px solid rgba(255,107,43,.1)}
+.g1{width:700px;height:700px;right:-180px;top:-180px;animation:gf 12s ease-in-out infinite}
+.g2{width:450px;height:450px;right:60px;top:60px;border-color:rgba(26,26,46,.05);animation:gf 10s ease-in-out infinite reverse}
+.g3{width:220px;height:220px;left:6%;bottom:18%;border-color:rgba(255,107,43,.12);animation:gf 8s ease-in-out infinite 2s}
+@keyframes gf{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-15px,20px) rotate(5deg)}}
+.hblob{position:absolute;width:900px;height:600px;right:-200px;top:50%;transform:translateY(-50%);background:radial-gradient(ellipse at 30% 50%,rgba(255,107,43,.06),transparent 70%);pointer-events:none}
+.hgrid{position:absolute;inset:0;background-image:linear-gradient(rgba(26,26,46,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(26,26,46,.025) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 40%,transparent 100%)}
+/* floating pills */
+.fp{position:absolute;background:white;border:1.5px solid var(--border);border-radius:50px;padding:10px 18px;display:flex;align-items:center;gap:10px;box-shadow:var(--shadow);animation:pf 6s ease-in-out infinite;z-index:2;white-space:nowrap}
+.fp:nth-child(1){animation-delay:0s}
+.fp:nth-child(2){animation-delay:-2.5s}
+.fp:nth-child(3){animation-delay:-4.5s}
+@keyframes pf{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.fp-ic{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+.fp strong{font-size:.78rem;font-weight:700;color:var(--blue);display:block;line-height:1.2}
+.fp small{font-size:.67rem;color:var(--muted)}
+/* hero text */
+.ht{position:relative;z-index:3;max-width:700px}
+.han{display:inline-flex;align-items:center;gap:10px;background:white;border:1.5px solid var(--border);border-radius:50px;padding:6px 16px 6px 6px;margin-bottom:28px;box-shadow:var(--shadow);animation:sld .8s ease both}
+@keyframes sld{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+.han-b{background:var(--brand);color:white;border-radius:50px;padding:4px 10px;font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.han-t{font-size:.78rem;font-weight:600;color:var(--mid)}
+.hh1{font-family:var(--font-h);font-size:clamp(3rem,6vw,5.5rem);font-weight:800;color:var(--blue);line-height:1.05;letter-spacing:-.03em;margin-bottom:26px;animation:slu .9s ease .1s both}
+@keyframes slu{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.hsub{font-size:clamp(1rem,1.8vw,1.15rem);color:var(--mid);line-height:1.75;margin-bottom:44px;max-width:560px;animation:slu 1s ease .2s both}
+.hctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:56px;animation:slu 1s ease .3s both}
+.htrust{display:flex;align-items:center;gap:20px;animation:slu 1s ease .4s both;flex-wrap:wrap}
+.tavs{display:flex}
+.tav{width:36px;height:36px;border-radius:50%;border:2.5px solid white;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;color:white;margin-left:-10px}
+.tav:first-child{margin-left:0}
+.ttxt{font-size:.82rem}
+.ttxt strong{color:var(--blue);font-weight:700}
+.ttxt span{color:var(--muted)}
+.tsep{width:1px;height:32px;background:var(--border)}
+.trat{display:flex;align-items:center;gap:6px}
+.stars{color:var(--gold);font-size:.85rem;letter-spacing:1px}
+.trat span{font-size:.82rem;font-weight:700;color:var(--blue)}
+ 
+/* CLIENTS */
+#clients{background:var(--blue);padding:36px 0}
+.cl{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.35);margin-bottom:22px;text-align:center}
+.cm-wrap{overflow:hidden}
+.cm-track{display:flex;gap:64px;animation:cmq 25s linear infinite;width:max-content}
+.cm-track:hover{animation-play-state:paused}
+@keyframes cmq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.cn{font-family:var(--font-h);font-size:1.1rem;font-weight:700;color:rgba(255,255,255,.22);letter-spacing:-.01em;white-space:nowrap;transition:color .3s}
+.cn:hover{color:rgba(255,255,255,.7)}
+ 
+/* SERVICES */
+#services{background:var(--cream)}
+.srv-layout{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:start}
+.srv-side{position:sticky;top:100px}
+.sni{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;cursor:pointer;transition:all .3s;border:1.5px solid transparent;margin-bottom:8px}
+.sni:hover{background:white;border-color:var(--border);box-shadow:var(--shadow)}
+.sni.on{background:var(--blue);border-color:var(--blue);box-shadow:0 8px 32px rgba(26,26,46,.2)}
+.sni.on .sni-ic{background:rgba(255,107,43,.2);color:var(--brand)}
+.sni.on .sni-t{color:white}
+.sni.on .sni-s{color:rgba(255,255,255,.45)}
+.sni-ic{width:42px;height:42px;border-radius:12px;background:var(--pale);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;transition:all .3s}
+.sni-t{font-weight:700;font-size:.9rem;color:var(--blue);transition:color .3s}
+.sni-s{font-size:.74rem;color:var(--muted);transition:color .3s}
+.srv-panels .sp{display:none;animation:pan .4s ease}
+.srv-panels .sp.on{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@keyframes pan{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.sc{background:white;border:1.5px solid var(--border);border-radius:var(--r);padding:30px;transition:all .4s;position:relative;overflow:hidden}
+.sc::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--brand),#FF8F5A);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.sc:hover{border-color:rgba(255,107,43,.2);transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.sc:hover::before{transform:scaleX(1)}
+.sc-ic{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:18px}
+.sc h3{font-family:var(--font-h);font-size:1rem;font-weight:700;color:var(--blue);margin-bottom:9px}
+.sc p{font-size:.84rem;color:var(--mid);line-height:1.65;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:.67rem;padding:4px 10px;border-radius:50px;background:var(--pale);color:var(--mid);font-weight:600;border:1px solid var(--border)}
+ 
+/* NUMBERS */
+#numbers{background:var(--blue);position:relative;overflow:hidden}
+#numbers::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 80% 50%,rgba(255,107,43,.08),transparent 70%)}
+.ng{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.07)}
+.nc{background:var(--blue);padding:clamp(32px,4vw,56px) clamp(24px,3vw,40px);position:relative;overflow:hidden;transition:background .3s}
+.nc:hover{background:var(--blue2)}
+.nc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--brand),transparent);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.nc:hover::after{transform:scaleX(1)}
+.nv{font-family:var(--font-h);font-size:clamp(2.5rem,5vw,4rem);font-weight:800;color:white;line-height:1;margin-bottom:8px}
+.nv span{color:var(--brand)}
+.nl2{font-size:.85rem;color:rgba(255,255,255,.5);font-weight:500}
+.nd{font-size:.75rem;color:rgba(255,255,255,.28);margin-top:5px;line-height:1.5}
+ 
+/* TALENT */
+#talent{background:white}
+.tt{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:52px}
+.pss{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin-bottom:52px}
+.pss::before{content:'';position:absolute;top:27px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,var(--brand),rgba(255,107,43,.2));z-index:0}
+.pi{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;z-index:1;padding:0 8px}
+.pn{width:54px;height:54px;border-radius:50%;background:white;border:2.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-weight:800;font-size:1rem;color:var(--muted);margin-bottom:12px;transition:all .5s;flex-shrink:0}
+.pi.done .pn{background:var(--brand);border-color:var(--brand);color:white;box-shadow:var(--shadow-brand)}
+.pi h4{font-size:.8rem;font-weight:700;color:var(--blue);margin-bottom:4px}
+.pi p{font-size:.7rem;color:var(--muted)}
+.tcg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tc{background:var(--cream);border:1.5px solid var(--border);border-radius:var(--r);padding:22px;transition:all .3s}
+.tc:hover{background:white;border-color:rgba(255,107,43,.2);transform:translateY(-4px);box-shadow:var(--shadow)}
+.tc-av{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-weight:800;font-size:.95rem;color:white;margin-bottom:12px;position:relative}
+.tc-av::after{content:'✓';position:absolute;bottom:-2px;right:-2px;width:17px;height:17px;border-radius:50%;background:var(--success);border:2px solid white;font-size:.55rem;color:white;display:flex;align-items:center;justify-content:center;font-weight:800}
+.tc h4{font-size:.88rem;font-weight:700;color:var(--blue);margin-bottom:2px}
+.tc .role{font-size:.73rem;color:var(--brand);font-weight:600;margin-bottom:10px}
+.tsk{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:11px}
+.tsk span{font-size:.64rem;padding:3px 9px;border-radius:50px;background:var(--pale);color:var(--mid);font-weight:600;border:1px solid var(--border)}
+.avail{display:inline-flex;align-items:center;gap:5px;font-size:.67rem;font-weight:700;color:var(--success)}
+.avail::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--success);animation:pg 2s infinite}
+@keyframes pg{0%,100%{opacity:1}50%{opacity:.3}}
+ 
+/* DIGITAL */
+#digital{background:var(--cream)}
+.dw{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.dl h2{font-family:var(--font-h);font-size:clamp(2rem,3.5vw,3rem);font-weight:800;color:var(--blue);line-height:1.1;letter-spacing:-.02em;margin-bottom:18px}
+.dl p{color:var(--mid);line-height:1.8;margin-bottom:28px}
+.dlist{display:flex;flex-direction:column;gap:10px;margin-bottom:32px}
+.di{display:flex;align-items:center;gap:14px;padding:14px 18px;background:white;border:1.5px solid var(--border);border-radius:14px;transition:all .3s}
+.di:hover{border-color:rgba(255,107,43,.25);transform:translateX(6px);box-shadow:var(--shadow)}
+.di-ic{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0}
+.di strong{font-size:.87rem;font-weight:700;color:var(--blue);display:block}
+.di span{font-size:.74rem;color:var(--muted)}
+/* Dashboard */
+.dash{background:white;border:1.5px solid var(--border);border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.dh{background:var(--blue);padding:14px 20px;display:flex;align-items:center;gap:8px}
+.dd{width:10px;height:10px;border-radius:50%}
+.din{padding:22px}
+.dkpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+.kpi{background:var(--pale);border-radius:12px;padding:14px}
+.kpi .kl{font-size:.67rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.kpi .kv{font-family:var(--font-h);font-size:1.4rem;font-weight:800;color:var(--blue);line-height:1}
+.kpi .kc{font-size:.67rem;color:var(--success);font-weight:700;margin-top:3px}
+.dca{background:var(--pale);border-radius:12px;padding:16px}
+.dct{font-size:.72rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px}
+.dcb{display:flex;align-items:flex-end;gap:5px;height:80px}
+.cb{flex:1;border-radius:4px 4px 0 0;transform-origin:bottom;animation:gcb .8s ease both}
+@keyframes gcb{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.cb:nth-child(odd){background:linear-gradient(to top,var(--brand-dark),var(--brand))}
+.cb:nth-child(even){background:linear-gradient(to top,var(--blue2),var(--blue))}
+.df{display:flex;justify-content:space-between;margin-top:12px}
+.df span{font-size:.7rem;color:var(--muted)}
+ 
+/* ABOUT */
+#about{background:white}
+.aw{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.av{position:relative}
+.amc{background:var(--blue);border-radius:28px;padding:44px 38px;color:white;position:relative;overflow:hidden}
+.amc::before{content:'';position:absolute;top:-60px;right:-60px;width:240px;height:240px;border-radius:50%;border:1px solid rgba(255,255,255,.06)}
+.amc::after{content:'';position:absolute;top:-20px;right:-20px;width:150px;height:150px;border-radius:50%;border:1px solid rgba(255,107,43,.12)}
+.amc-yr{font-family:var(--font-h);font-size:5rem;font-weight:800;color:rgba(255,255,255,.05);line-height:1;position:absolute;top:20px;right:28px}
+.amc-tag{display:inline-block;background:rgba(255,107,43,.18);color:var(--brand);padding:5px 14px;border-radius:50px;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:18px}
+.amc-big{font-family:var(--font-h);font-size:3.5rem;font-weight:800;line-height:1;margin-bottom:8px}
+.amc-big span{color:var(--brand)}
+.amc-d{font-size:.88rem;color:rgba(255,255,255,.55);line-height:1.7}
+.amc-st{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.ast{background:rgba(255,255,255,.06);border-radius:12px;padding:16px}
+.ast .n{font-family:var(--font-h);font-size:1.8rem;font-weight:800;color:white;line-height:1}
+.ast .n em{color:var(--brand);font-style:normal}
+.ast .l{font-size:.7rem;color:rgba(255,255,255,.45);margin-top:3px}
+.afl1{position:absolute;top:-18px;right:-22px;background:white;border:1.5px solid var(--border);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow-lg);animation:pf 5s ease-in-out infinite}
+.afl2{position:absolute;bottom:-14px;left:-22px;background:var(--brand);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow-brand);animation:pf 6s ease-in-out infinite 2s}
+.ar h2{font-family:var(--font-h);font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;color:var(--blue);line-height:1.15;letter-spacing:-.02em;margin-bottom:18px}
+.ar p{color:var(--mid);line-height:1.8;margin-bottom:14px}
+.tl{margin:28px 0}
+.tli{display:flex;gap:18px;padding:18px 0;border-left:2px solid var(--border);padding-left:22px;margin-left:12px;position:relative}
+.tli::before{content:'';position:absolute;left:-7px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(255,107,43,.12)}
+.ty{font-family:var(--font-h);font-size:.7rem;font-weight:800;color:var(--brand);min-width:32px;margin-top:3px;text-transform:uppercase;letter-spacing:.06em}
+.tit{font-size:.88rem;font-weight:700;color:var(--blue);margin-bottom:2px}
+.tid{font-size:.77rem;color:var(--muted);line-height:1.5}
+ 
+/* TESTIMONIALS */
+#testi{background:var(--cream)}
+.tsg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tcard{background:white;border:1.5px solid var(--border);border-radius:var(--r);padding:34px;transition:all .4s;position:relative}
+.tcard:hover{border-color:rgba(255,107,43,.2);transform:translateY(-8px);box-shadow:var(--shadow-lg)}
+.tct{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.tcs{color:var(--gold);font-size:.88rem;letter-spacing:2px}
+.tcl{width:34px;height:34px;background:var(--pale);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-size:.72rem;font-weight:800;color:var(--muted)}
+.tcq{font-size:.88rem;color:var(--mid);line-height:1.75;margin-bottom:26px;font-style:italic}
+.tcq::before{content:'"';font-size:2rem;color:var(--brand);font-family:var(--font-h);line-height:0;vertical-align:-.4em;margin-right:4px;opacity:.35}
+.tca{display:flex;align-items:center;gap:12px}
+.tca-av{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-weight:800;font-size:.82rem;color:white}
+.tca-name{font-size:.86rem;font-weight:700;color:var(--blue)}
+.tca-role{font-size:.73rem;color:var(--muted);margin-top:2px}
+ 
+/* BLOG */
+#blog{background:white}
+.bg{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.bc{background:var(--cream);border:1.5px solid var(--border);border-radius:var(--r);overflow:hidden;transition:all .4s;display:flex;flex-direction:column}
+.bc:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:rgba(255,107,43,.15)}
+.bt{height:175px;display:flex;align-items:center;justify-content:center;font-size:3.5rem;position:relative}
+.bcat{position:absolute;top:14px;left:14px;font-size:.64rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:5px 12px;border-radius:50px;background:white;color:var(--brand);border:1.5px solid rgba(255,107,43,.18)}
+.bb{padding:24px;flex:1;display:flex;flex-direction:column}
+.bm{display:flex;align-items:center;gap:10px;font-size:.72rem;color:var(--muted);margin-bottom:11px}
+.bc h3{font-family:var(--font-h);font-size:.98rem;font-weight:700;color:var(--blue);line-height:1.4;margin-bottom:9px}
+.bc p{font-size:.82rem;color:var(--mid);line-height:1.65;flex:1;margin-bottom:18px}
+.bl{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;color:var(--brand);transition:gap .25s}
+.bc:hover .bl{gap:12px}
+ 
+/* CTA */
+#cta{background:var(--blue);overflow:hidden;position:relative}
+#cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 20% 50%,rgba(255,107,43,.1),transparent 60%)}
+#cta::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.035) 1.5px,transparent 1.5px);background-size:32px 32px}
+.ctac{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.ctl h2{font-family:var(--font-h);font-size:clamp(2rem,4vw,3.2rem);font-weight:800;color:white;line-height:1.1;letter-spacing:-.02em;margin-bottom:18px}
+.ctl p{color:rgba(255,255,255,.5);font-size:1.05rem;line-height:1.7;margin-bottom:32px}
+.cacts{display:flex;gap:14px;flex-wrap:wrap}
+.cch{display:flex;flex-direction:column;gap:13px;margin-top:28px}
+.cci{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.55);font-size:.84rem}
+.cci::before{content:'✓';width:22px;height:22px;border-radius:50%;background:rgba(255,107,43,.18);display:inline-flex;align-items:center;justify-content:center;font-size:.68rem;font-weight:800;color:var(--brand);flex-shrink:0}
+.cfc{background:white;border-radius:24px;padding:38px;box-shadow:0 32px 80px rgba(0,0,0,.3)}
+.cft{font-family:var(--font-h);font-size:1.25rem;font-weight:800;color:var(--blue);margin-bottom:22px}
+.cfr{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cfg{margin-bottom:12px}
+.cfg label{display:block;font-size:.73rem;font-weight:700;color:var(--mid);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}
+.cfg input,.cfg textarea,.cfg select{width:100%;padding:12px 14px;background:var(--pale);border:1.5px solid var(--border);border-radius:10px;color:var(--blue);font-family:var(--font-b);font-size:.87rem;outline:none;transition:all .3s}
+.cfg input:focus,.cfg textarea:focus,.cfg select:focus{border-color:var(--brand);background:white;box-shadow:0 0 0 3px rgba(255,107,43,.08)}
+.cfg input::placeholder,.cfg textarea::placeholder{color:var(--muted)}
+.cfg textarea{min-height:88px;resize:none}
+.cfg select option{background:white}
+.cfs{width:100%;padding:14px;font-size:.92rem;border-radius:12px;margin-top:4px}
+.cfok{display:none;background:rgba(16,185,129,.08);border:1.5px solid rgba(16,185,129,.2);border-radius:10px;padding:15px;text-align:center;color:var(--success);font-weight:700;margin-top:10px;font-size:.86rem}
+ 
+/* FOOTER */
+#footer{background:var(--blue);padding:76px 0 34px;position:relative;overflow:hidden}
+#footer::before{content:'JPIT';position:absolute;bottom:-60px;right:-20px;font-family:var(--font-h);font-size:18rem;font-weight:800;color:rgba(255,255,255,.02);pointer-events:none;line-height:1}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:52px;margin-bottom:60px}
+.fb p{color:rgba(255,255,255,.38);font-size:.87rem;line-height:1.7;margin:14px 0 22px;max-width:270px}
+.soc{display:flex;gap:10px}
+.sa{width:37px;height:37px;border-radius:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;font-size:.8rem;color:rgba(255,255,255,.38);transition:all .25s}
+.sa:hover{background:rgba(255,107,43,.15);border-color:rgba(255,107,43,.3);color:var(--brand)}
+.fc h4{font-family:var(--font-h);font-size:.76rem;font-weight:800;color:rgba(255,255,255,.28);text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px}
+.fl{list-style:none;display:flex;flex-direction:column;gap:9px}
+.fl a{font-size:.85rem;color:rgba(255,255,255,.38);transition:color .2s}
+.fl a:hover{color:rgba(255,255,255,.88)}
+.fbot{border-top:1px solid rgba(255,255,255,.07);padding-top:30px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.fbot p{font-size:.8rem;color:rgba(255,255,255,.28)}
+.fbadges{display:flex;gap:9px;flex-wrap:wrap}
+.fbd{font-size:.68rem;padding:5px 11px;border-radius:50px;border:1px solid rgba(255,255,255,.09);color:rgba(255,255,255,.28)}
+ 
+/* CHATBOT */
+#cbb{position:fixed;bottom:28px;right:28px;z-index:990;width:58px;height:58px;border-radius:50%;background:var(--brand);box-shadow:var(--shadow-brand);display:flex;align-items:center;justify-content:center;font-size:1.4rem;transition:all .3s;animation:cbp 3s ease-in-out infinite}
+@keyframes cbp{0%,100%{box-shadow:0 8px 32px rgba(255,107,43,.3)}50%{box-shadow:0 8px 48px rgba(255,107,43,.55)}}
+#cbb:hover{transform:scale(1.1) rotate(-5deg)}
+#cbp{position:fixed;bottom:100px;right:28px;z-index:990;width:320px;background:white;border:1.5px solid var(--border);border-radius:20px;box-shadow:var(--shadow-lg);transform:scale(0) translateY(20px);transform-origin:bottom right;transition:all .35s cubic-bezier(.34,1.56,.64,1);opacity:0;pointer-events:none}
+#cbp.open{transform:scale(1) translateY(0);opacity:1;pointer-events:all}
+.cbh{background:var(--blue);padding:15px 17px;border-radius:18px 18px 0 0;display:flex;align-items:center;gap:10px}
+.cbha{width:34px;height:34px;border-radius:50%;background:rgba(255,107,43,.18);display:flex;align-items:center;justify-content:center;font-size:.88rem}
+.cbh strong{color:white;font-size:.86rem;font-weight:700;display:block}
+.cbh small{color:rgba(255,255,255,.45);font-size:.68rem}
+.cbms{padding:15px;height:200px;overflow-y:auto;display:flex;flex-direction:column;gap:9px}
+.cbms::-webkit-scrollbar{width:3px}
+.cbms::-webkit-scrollbar-thumb{background:var(--border)}
+.cbm{max-width:85%;padding:8px 13px;border-radius:13px;font-size:.8rem;line-height:1.55}
+.cbm.b{background:var(--pale);color:var(--mid);border-bottom-left-radius:3px;align-self:flex-start}
+.cbm.u{background:var(--brand);color:white;border-bottom-right-radius:3px;align-self:flex-end;font-weight:600}
+.cbir{padding:11px;border-top:1px solid var(--border);display:flex;gap:8px}
+.cbir input{flex:1;background:var(--pale);border:1.5px solid var(--border);border-radius:9px;padding:8px 12px;color:var(--blue);font-size:.8rem;font-family:var(--font-b);outline:none;transition:border-color .2s}
+.cbir input:focus{border-color:var(--brand)}
+.cbir button{width:34px;height:34px;border-radius:9px;background:var(--brand);border:none;cursor:pointer;color:white;font-weight:800;font-size:.88rem;transition:all .2s}
+.cbir button:hover{background:var(--brand-dark);transform:scale(1.08)}
+ 
+/* BACK TO TOP */
+#btt{position:fixed;bottom:28px;left:28px;z-index:990;width:44px;height:44px;border-radius:50%;background:white;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:.88rem;color:var(--brand);box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s}
+#btt.show{opacity:1;pointer-events:all}
+#btt:hover{background:var(--brand);color:white;border-color:var(--brand);transform:translateY(-3px)}
+ 
+/* SCROLL REVEAL */
+.sr{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.sr.in{opacity:1;transform:none}
+.sl{opacity:0;transform:translateX(-30px);transition:opacity .7s ease,transform .7s ease}
+.sl.in{opacity:1;transform:none}
+.sr2{opacity:0;transform:translateX(30px);transition:opacity .7s ease,transform .7s ease}
+.sr2.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.15s}.d3{transition-delay:.2s}.d4{transition-delay:.25s}.d5{transition-delay:.3s}
+ 
+/* ===== RESPONSIVE TABLET ≤1024px ===== */
+@media(max-width:1024px){
+  .srv-layout{grid-template-columns:1fr}
+  .srv-side{position:static;display:flex;flex-wrap:wrap;gap:8px}
+  .sni{flex:1;min-width:140px}
+  .srv-panels .sp.on{grid-template-columns:1fr 1fr}
+  .ng{grid-template-columns:repeat(2,1fr)}
+  .tt{grid-template-columns:1fr}
+  .tcg{grid-template-columns:repeat(2,1fr)}
+  .pss{grid-template-columns:repeat(3,1fr);gap:18px}
+  .pss::before{display:none}
+  .dw{grid-template-columns:1fr;gap:48px}
+  .aw{grid-template-columns:1fr;gap:48px}
+  .afl1,.afl2{display:none}
+  .tsg{grid-template-columns:1fr 1fr}
+  .bg{grid-template-columns:1fr 1fr}
+  .ctac{grid-template-columns:1fr;gap:48px}
+  .fg{grid-template-columns:1fr 1fr;gap:36px}
+  .fp{display:none}
+  .htrust .tsep{display:none}
+}
+ 
+/* ===== RESPONSIVE MOBILE ≤768px ===== */
+@media(max-width:768px){
+  .nl,.na{display:none}
+  .burg{display:flex}
+  #hero{min-height:auto;padding-top:80px;padding-bottom:56px}
+  .hh1{font-size:clamp(2.2rem,9vw,3rem)}
+  .hsub{font-size:.95rem}
+  .btn-lg{padding:14px 24px;font-size:.88rem}
+  .ng{grid-template-columns:1fr 1fr}
+  .tcg{grid-template-columns:1fr 1fr}
+  .pss{grid-template-columns:1fr 1fr;gap:14px}
+  .tsg{grid-template-columns:1fr}
+  .bg{grid-template-columns:1fr}
+  .ctac{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr;gap:28px}
+  .fbot{flex-direction:column;align-items:flex-start}
+  #cbp{width:calc(100vw - 48px);right:24px}
+  .srv-panels .sp.on{grid-template-columns:1fr}
+  .htrust{flex-direction:column;align-items:flex-start;gap:12px}
+  .cfr{grid-template-columns:1fr}
+  .amc-st{grid-template-columns:1fr 1fr}
+}
+ 
+/* ===== RESPONSIVE SMALL ≤480px ===== */
+@media(max-width:480px){
+  .hh1{font-size:2rem}
+  .ng{grid-template-columns:1fr 1fr}
+  .tcg,.pss{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr}
+  .sh h2{font-size:1.75rem}
+  .dl h2,.ar h2,.ctl h2{font-size:1.85rem}
+  .cfc{padding:24px}
+  .amc-big{font-size:2.5rem}
+  .sni{min-width:calc(50% - 4px)}
+}
+</style>
+</head>
+<body>
+ 
+<!-- ===== NAVBAR ===== -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="ni">
+      <a href="#hero" class="logo" aria-label="JPIT Staffing home">
+        <div class="lb"><div class="lbi">JP</div></div>
+        <div>
+          <div class="lt">JPIT <span>Staffing</span></div>
+          <small class="lt small">IT Talent · Software · Digital</small>
+        </div>
+      </a>
+      <ul class="nl">
+        <li><a href="#services" class="nl-a">Services</a></li>
+        <li><a href="#talent" class="nl-a">Talent</a></li>
+        <li><a href="#digital" class="nl-a">Digital</a></li>
+        <li><a href="#about" class="nl-a">About</a></li>
+        <li><a href="#testi" class="nl-a">Clients</a></li>
+        <li><a href="#blog" class="nl-a">Blog</a></li>
+      </ul>
+      <div class="na">
+        <a href="#cta" class="btn btn-outline btn-sm">Get Quote</a>
+        <a href="#cta" class="btn btn-brand btn-sm">Book Demo <span class="ai">↗</span></a>
+      </div>
+      <button class="burg" id="burg" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mob" id="mob" role="dialog" aria-label="Mobile navigation">
+  <a href="#services" onclick="cm()">Services</a>
+  <a href="#talent" onclick="cm()">IT Talent</a>
+  <a href="#digital" onclick="cm()">Digital Marketing</a>
+  <a href="#about" onclick="cm()">About Us</a>
+  <a href="#testi" onclick="cm()">Client Stories</a>
+  <a href="#blog" onclick="cm()">Blog</a>
+  <a href="#cta" onclick="cm()" class="btn btn-brand" style="justify-content:center;border-radius:14px;margin-top:10px">Book a Free Demo ↗</a>
+</div>
+ 
+<!-- ===== HERO ===== -->
+<section id="hero" aria-label="Hero section">
+  <div class="hc">
+    <div class="gc g1"></div><div class="gc g2"></div><div class="gc g3"></div>
+    <div class="hblob"></div><div class="hgrid"></div>
+  </div>
+  <div class="fp" style="top:18%;right:8%">
+    <div class="fp-ic" style="background:#FFF0E8">🚀</div>
+    <div><strong>72h Placement</strong><small>Avg. time-to-hire</small></div>
+  </div>
+  <div class="fp" style="top:58%;right:5%">
+    <div class="fp-ic" style="background:#EEF6FF">☁️</div>
+    <div><strong>Cloud Architect</strong><small>Just placed · AWS</small></div>
+  </div>
+  <div class="fp" style="bottom:22%;right:15%">
+    <div class="fp-ic" style="background:#F0FFF7">✅</div>
+    <div><strong>98% Satisfaction</strong><small>Client verified</small></div>
+  </div>
+  <div class="container" style="position:relative;z-index:3">
+    <div class="ht">
+      <div class="han">
+        <span class="han-b">New</span>
+        <span class="han-t">AI-powered talent matching now live →</span>
+      </div>
+      <h1 class="hh1">
+        Where <span class="mark-fill">IT Talent</span><br>
+        Meets <span class="underline-mark">Ambition</span>
+      </h1>
+      <p class="hsub">JPIT Staffing is your end-to-end technology partner — elite IT recruitment, custom software development, digital marketing, and BPO. All under one roof for companies that refuse to settle.</p>
+      <div class="hctas">
+        <a href="#services" class="btn btn-brand btn-lg">Explore Services <span class="ai">→</span></a>
+        <a href="#talent" class="btn btn-dark btn-lg">Find Talent</a>
+        <a href="#cta" class="btn btn-outline btn-lg">Free Consultation</a>
+      </div>
+      <div class="htrust">
+        <div class="tavs">
+          <div class="tav" style="background:linear-gradient(135deg,#FF6B2B,#FF9A5A)">MR</div>
+          <div class="tav" style="background:linear-gradient(135deg,#1A1A2E,#2D2D4A)">SP</div>
+          <div class="tav" style="background:linear-gradient(135deg,#10B981,#34D399)">AK</div>
+          <div class="tav" style="background:linear-gradient(135deg,#F5A623,#FFCA6A)">LM</div>
+          <div class="tav" style="background:linear-gradient(135deg,#6366F1,#8B8EF7)">+</div>
+        </div>
+        <div class="ttxt"><strong>500+ companies</strong><br><span>trust JPIT to power their tech teams</span></div>
+        <div class="tsep"></div>
+        <div class="trat"><span class="stars">★★★★★</span><span>4.9/5.0</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== CLIENTS ===== -->
+<div id="clients" aria-hidden="true">
+  <div class="container"><div class="cl">Trusted by industry leaders worldwide</div></div>
+  <div class="cm-wrap">
+    <div class="cm-track">
+      <span class="cn">FinEdge</span><span class="cn">NovaSystems</span><span class="cn">TechCorp</span><span class="cn">Lumen Labs</span><span class="cn">DataAxis</span><span class="cn">CloudVox</span><span class="cn">InnoTech</span><span class="cn">StratusIO</span><span class="cn">ByteForge</span><span class="cn">NexaCloud</span><span class="cn">PivotAI</span>
+      <span class="cn">FinEdge</span><span class="cn">NovaSystems</span><span class="cn">TechCorp</span><span class="cn">Lumen Labs</span><span class="cn">DataAxis</span><span class="cn">CloudVox</span><span class="cn">InnoTech</span><span class="cn">StratusIO</span><span class="cn">ByteForge</span><span class="cn">NexaCloud</span><span class="cn">PivotAI</span>
+    </div>
+  </div>
+</div>
+ 
+<!-- ===== SERVICES ===== -->
+<section id="services" class="sec" aria-labelledby="srv-h">
+  <div class="container">
+    <div class="sh sr">
+      <div class="eyebrow"><div class="ey-dot">◆</div>Our Solutions</div>
+      <h2 id="srv-h">One Partner. Every Tech Need.</h2>
+      <p>IT recruitment, software engineering, digital marketing, BPO — everything your business needs to grow, from a single trusted partner.</p>
+    </div>
+    <div class="srv-layout">
+      <div class="srv-side">
+        <div class="sni on" onclick="st('s1',this)"><div class="sni-ic">👥</div><div><div class="sni-t">IT Staffing</div><div class="sni-s">Recruit &amp; place talent</div></div></div>
+        <div class="sni" onclick="st('s2',this)"><div class="sni-ic">💻</div><div><div class="sni-t">Software Services</div><div class="sni-s">Build &amp; modernise</div></div></div>
+        <div class="sni" onclick="st('s3',this)"><div class="sni-ic">📈</div><div><div class="sni-t">Digital Marketing</div><div class="sni-s">Grow online</div></div></div>
+        <div class="sni" onclick="st('s4',this)"><div class="sni-ic">🏢</div><div><div class="sni-t">BPO &amp; Consulting</div><div class="sni-s">Operate smarter</div></div></div>
+      </div>
+      <div class="srv-panels">
+        <div class="sp on" id="s1">
+          <div class="sc"><div class="sc-ic" style="background:#FFF0E8">👥</div><h3>IT Recruitment</h3><p>Pre-vetted developers, architects, data engineers and more. Contract, permanent, or C2H filled in under 72 hours.</p><div class="chips"><span class="chip">Contract</span><span class="chip">Permanent</span><span class="chip">C2H</span><span class="chip">Remote</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#F0FFF7">🎯</div><h3>Technical Screening</h3><p>5-stage vetting: coding assessments, domain interviews, culture fit, reference checks, and background verification.</p><div class="chips"><span class="chip">Coding Tests</span><span class="chip">Interviews</span><span class="chip">Background</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#F0F4FF">🌍</div><h3>Global Talent Network</h3><p>50,000+ pre-screened IT professionals across the US, India, and globally. Any stack, any timezone, any level.</p><div class="chips"><span class="chip">US H1B</span><span class="chip">India</span><span class="chip">Global Remote</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#FFF8ED">🤖</div><h3>AI-Powered Matching</h3><p>Proprietary AI pre-screens thousands of profiles for technical depth and role alignment — 60% faster shortlisting.</p><div class="chips"><span class="chip">Smart Match</span><span class="chip">AI Screening</span><span class="chip">Fast Delivery</span></div></div>
+        </div>
+        <div class="sp" id="s2">
+          <div class="sc"><div class="sc-ic" style="background:#FFF0E8">💻</div><h3>Custom Software Dev</h3><p>Full-cycle development — web apps, mobile apps, APIs, and enterprise platforms. React, Node.js, Python, Java.</p><div class="chips"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Python</span><span class="chip">Java</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#F0FFF7">🔄</div><h3>App Modernization</h3><p>Migrate legacy systems to cloud-native architectures. Improve performance, slash costs, and future-proof your stack.</p><div class="chips"><span class="chip">Cloud Migration</span><span class="chip">Microservices</span><span class="chip">Docker</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#FFF8F0">🛡️</div><h3>Testing &amp; QA</h3><p>Manual and automated testing: unit, integration, performance, security, and UAT. Ship with total confidence.</p><div class="chips"><span class="chip">Selenium</span><span class="chip">Cypress</span><span class="chip">Jest</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#F0F4FF">⚙️</div><h3>DevOps &amp; CI/CD</h3><p>Accelerate release pipelines with containerization, infrastructure-as-code, and automated deployment practices.</p><div class="chips"><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">CI/CD</span></div></div>
+        </div>
+        <div class="sp" id="s3">
+          <div class="sc"><div class="sc-ic" style="background:#FFF0E8">🔍</div><h3>SEO Optimization</h3><p>Rank higher and drive organic traffic. Technical SEO, content strategy, link building that converts visitors to leads.</p><div class="chips"><span class="chip">Technical SEO</span><span class="chip">Content</span><span class="chip">Link Building</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#F0FFF7">📱</div><h3>Social Media Marketing</h3><p>Build brand presence and generate leads on LinkedIn, Instagram, and Meta. Strategy, content creation, and paid ads.</p><div class="chips"><span class="chip">LinkedIn Ads</span><span class="chip">Meta Ads</span><span class="chip">Content</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#FFF8F0">✉️</div><h3>Email &amp; SMS Campaigns</h3><p>Automated email sequences, SMS marketing, and lead nurturing flows that convert prospects into paying clients.</p><div class="chips"><span class="chip">Automation</span><span class="chip">SMS</span><span class="chip">CRM</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#F0F4FF">🖥️</div><h3>Website Revamping</h3><p>Transform outdated sites into modern, high-converting digital experiences with improved UX, speed, and SEO.</p><div class="chips"><span class="chip">UI/UX</span><span class="chip">CMS</span><span class="chip">Speed Opt.</span></div></div>
+        </div>
+        <div class="sp" id="s4">
+          <div class="sc"><div class="sc-ic" style="background:#FFF0E8">🏢</div><h3>BPO Services</h3><p>Offshore back-office operations, data entry, customer support, and admin workflows. Reduce overhead, maintain quality.</p><div class="chips"><span class="chip">Data Entry</span><span class="chip">Support</span><span class="chip">Admin</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#F0FFF7">📊</div><h3>Business Consulting</h3><p>Technology strategy, digital transformation roadmaps, and process optimisation for SMBs and enterprise clients.</p><div class="chips"><span class="chip">Strategy</span><span class="chip">Roadmap</span><span class="chip">Process Design</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#FFF8F0">🎯</div><h3>Lead Generation</h3><p>B2B lead generation using outbound email, LinkedIn outreach, and paid acquisition funnels that scale.</p><div class="chips"><span class="chip">B2B</span><span class="chip">LinkedIn</span><span class="chip">Paid Funnels</span></div></div>
+          <div class="sc"><div class="sc-ic" style="background:#F0F4FF">🔒</div><h3>Cybersecurity</h3><p>Security assessments, compliance frameworks (SOC2, ISO 27001), penetration testing, and 24/7 threat monitoring.</p><div class="chips"><span class="chip">Pen Testing</span><span class="chip">SIEM</span><span class="chip">Compliance</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== NUMBERS ===== -->
+<section id="numbers" class="sec-sm" aria-label="Key metrics">
+  <div class="ng">
+    <div class="nc sr"><div class="nv" id="n1">72<span>h</span></div><div class="nl2">Average Time-to-Hire</div><div class="nd">From brief to qualified shortlist</div></div>
+    <div class="nc sr d1"><div class="nv" id="n2">500<span>+</span></div><div class="nl2">Clients Served</div><div class="nd">US, India, and global markets</div></div>
+    <div class="nc sr d2"><div class="nv" id="n3">98<span>%</span></div><div class="nl2">Satisfaction Rate</div><div class="nd">Verified feedback across all services</div></div>
+    <div class="nc sr d3"><div class="nv" id="n4">2k<span>+</span></div><div class="nl2">Successful Placements</div><div class="nd">IT professionals placed and thriving</div></div>
+  </div>
+</section>
+ 
+<!-- ===== TALENT ===== -->
+<section id="talent" class="sec" aria-labelledby="tal-h">
+  <div class="container">
+    <div class="tt">
+      <div class="sl">
+        <div class="eyebrow"><div class="ey-dot">◆</div>Talent Pipeline</div>
+        <h2 id="tal-h" style="font-family:var(--font-h);font-size:clamp(2rem,3.5vw,2.8rem);font-weight:800;color:var(--blue);line-height:1.1;letter-spacing:-.02em;margin-top:12px">From Brief to Hired<br>in 72 Hours</h2>
+      </div>
+      <div class="sr2">
+        <p style="color:var(--mid);line-height:1.8;margin-bottom:22px">Our AI-enhanced recruitment process delivers pre-vetted candidates faster than any traditional agency. No bulk CVs — just the right people for your exact role.</p>
+        <a href="#cta" class="btn btn-brand">Request Talent <span class="ai">→</span></a>
+      </div>
+    </div>
+    <div class="pss sr" id="pss">
+      <div class="pi"><div class="pn">01</div><h4>Discovery</h4><p>Understand needs &amp; culture</p></div>
+      <div class="pi"><div class="pn">02</div><h4>AI Sourcing</h4><p>Scan 50k+ profiles instantly</p></div>
+      <div class="pi"><div class="pn">03</div><h4>Vetting</h4><p>5-stage screening process</p></div>
+      <div class="pi"><div class="pn">04</div><h4>Shortlist</h4><p>Top 3–5 profiles delivered</p></div>
+      <div class="pi"><div class="pn">05</div><h4>Onboard</h4><p>Placement + 90-day support</p></div>
+    </div>
+    <div class="tcg">
+      <div class="tc sr d1"><div class="tc-av" style="background:linear-gradient(135deg,#FF6B2B,#FF9A5A)">AS</div><h4>Arjun Sharma</h4><div class="role">Full Stack Engineer</div><div class="tsk"><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>AWS</span></div><div class="avail">Available Now</div></div>
+      <div class="tc sr d2"><div class="tc-av" style="background:linear-gradient(135deg,#1A1A2E,#3D3D6E)">PM</div><h4>Priya Mehta</h4><div class="role">Cloud Architect</div><div class="tsk"><span>AWS</span><span>Terraform</span><span>Kubernetes</span><span>Azure</span></div><div class="avail">Available Now</div></div>
+      <div class="tc sr d3"><div class="tc-av" style="background:linear-gradient(135deg,#10B981,#34D399)">RK</div><h4>Rahul Kumar</h4><div class="role">Data Engineer</div><div class="tsk"><span>Spark</span><span>Snowflake</span><span>Python</span><span>dbt</span></div><div class="avail">Available in 2 weeks</div></div>
+      <div class="tc sr d4"><div class="tc-av" style="background:linear-gradient(135deg,#6366F1,#8B8EF7)">SG</div><h4>Sneha Gupta</h4><div class="role">Cybersecurity Analyst</div><div class="tsk"><span>SIEM</span><span>SOC</span><span>CISSP</span><span>Pen Test</span></div><div class="avail">Available Now</div></div>
+    </div>
+    <div style="text-align:center;margin-top:32px" class="sr">
+      <a href="#cta" class="btn btn-dark">Submit a Job Brief →</a>
+      <a href="#cta" class="btn btn-outline" style="margin-left:12px">View All Roles</a>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== DIGITAL ===== -->
+<section id="digital" class="sec" aria-labelledby="dig-h">
+  <div class="container">
+    <div class="dw">
+      <div class="dl sl">
+        <div class="eyebrow"><div class="ey-dot">◆</div>Digital &amp; Marketing</div>
+        <h2 id="dig-h">Grow Your Brand With Data-Driven Strategies</h2>
+        <p>Beyond IT staffing, JPIT delivers full-service digital marketing that turns clicks into clients — from SEO and social to email automation and website transformation.</p>
+        <div class="dlist">
+          <div class="di"><div class="di-ic" style="background:#FFF0E8">🔍</div><div><strong>SEO Optimization</strong><span>Rank higher, drive 2–3× more organic traffic in 90 days</span></div></div>
+          <div class="di"><div class="di-ic" style="background:#F0F4FF">📱</div><div><strong>Social Media &amp; Paid Ads</strong><span>LinkedIn, Meta, and Google campaigns that convert</span></div></div>
+          <div class="di"><div class="di-ic" style="background:#F0FFF7">✉️</div><div><strong>Email &amp; SMS Marketing</strong><span>Automated nurture sequences with measurable ROI</span></div></div>
+          <div class="di"><div class="di-ic" style="background:#FFF8F0">🎯</div><div><strong>Lead Generation</strong><span>B2B outbound and inbound pipelines that scale</span></div></div>
+        </div>
+        <a href="#cta" class="btn btn-brand">Get a Free Digital Audit <span class="ai">→</span></a>
+      </div>
+      <div class="sr2">
+        <div class="dash">
+          <div class="dh">
+            <div class="dd" style="background:#ff5f57"></div>
+            <div class="dd" style="background:#febc2e"></div>
+            <div class="dd" style="background:#28c840"></div>
+            <span style="font-size:.74rem;color:rgba(255,255,255,.38);margin-left:10px">JPIT Digital Dashboard · Live</span>
+          </div>
+          <div class="din">
+            <div class="dkpis">
+              <div class="kpi"><div class="kl">Organic Traffic</div><div class="kv">48.2k</div><div class="kc">↑ 127% MoM</div></div>
+              <div class="kpi"><div class="kl">Leads</div><div class="kv">342</div><div class="kc">↑ 84% MoM</div></div>
+              <div class="kpi"><div class="kl">Conv. Rate</div><div class="kv">7.4%</div><div class="kc">↑ 2.1 pts</div></div>
+            </div>
+            <div class="dca">
+              <div class="dct">Monthly Performance</div>
+              <div class="dcb" id="dcb">
+                <div class="cb" style="height:35%"></div><div class="cb" style="height:50%"></div>
+                <div class="cb" style="height:42%"></div><div class="cb" style="height:68%"></div>
+                <div class="cb" style="height:55%"></div><div class="cb" style="height:80%"></div>
+                <div class="cb" style="height:73%"></div><div class="cb" style="height:90%"></div>
+                <div class="cb" style="height:85%"></div><div class="cb" style="height:100%"></div>
+                <div class="cb" style="height:95%"></div><div class="cb" style="height:88%"></div>
+              </div>
+              <div class="df"><span>Jan 2025</span><span>Jun 2025</span><span>Dec 2025</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== ABOUT ===== -->
+<section id="about" class="sec" aria-labelledby="abt-h">
+  <div class="container">
+    <div class="aw">
+      <div class="av sl">
+        <div class="amc">
+          <div class="amc-yr">2021</div>
+          <div class="amc-tag">Founded · Wyoming, USA</div>
+          <div class="amc-big">500<span>+</span><br>Clients</div>
+          <div class="amc-d">From a US-based IT staffing startup to a full-service technology partner with clients across the globe and delivery centers in the US and India.</div>
+          <div class="amc-st">
+            <div class="ast"><div class="n">2k<em>+</em></div><div class="l">Placements Made</div></div>
+            <div class="ast"><div class="n">40<em>+</em></div><div class="l">Tech Domains</div></div>
+            <div class="ast"><div class="n">94<em>%</em></div><div class="l">Retention Rate</div></div>
+            <div class="ast"><div class="n">4.9<em>★</em></div><div class="l">Client Rating</div></div>
+          </div>
+        </div>
+        <div class="afl1">
+          <div style="font-size:.7rem;color:var(--muted);margin-bottom:3px;font-weight:600">US Headquarters</div>
+          <div style="font-size:.88rem;font-weight:700;color:var(--blue)">Wyoming, USA 🇺🇸</div>
+        </div>
+        <div class="afl2">
+          <div style="font-size:.7rem;color:rgba(255,255,255,.7);margin-bottom:3px;font-weight:600">Delivery Center</div>
+          <div style="font-size:.88rem;font-weight:700;color:white">Pune, India 🇮🇳</div>
+        </div>
+      </div>
+      <div class="ar sr2">
+        <div class="eyebrow"><div class="ey-dot">◆</div>About JPIT</div>
+        <h2 id="abt-h">Your Bridge Between Talent &amp; Technology</h2>
+        <p>JPIT Staffing was built on a simple belief: businesses deserve a technology partner who truly understands their goals. We combine global reach with genuine human expertise to deliver outcomes — not just resumes.</p>
+        <p>Our team spans IT recruitment specialists, software engineers, digital marketers, and business consultants working as one integrated unit on your behalf.</p>
+        <div class="tl">
+          <div class="tli"><div class="ty">2021</div><div><div class="tit">Founded in Wyoming</div><div class="tid">IT Staffing launched with focus on US market placements</div></div></div>
+          <div class="tli"><div class="ty">2022</div><div><div class="tit">Software Services Added</div><div class="tid">Custom development and QA practice launched</div></div></div>
+          <div class="tli"><div class="ty">2023</div><div><div class="tit">Digital Marketing Division</div><div class="tid">Full SEO, social media, and lead generation practice</div></div></div>
+          <div class="tli"><div class="ty">2024</div><div><div class="tit">India Delivery Center</div><div class="tid">Pune office opened; 500+ client milestone achieved</div></div></div>
+          <div class="tli"><div class="ty">2025</div><div><div class="tit">AI-Powered Platform</div><div class="tid">Proprietary AI matching system now in production</div></div></div>
+        </div>
+        <a href="#cta" class="btn btn-brand">Partner With Us <span class="ai">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testi" class="sec" aria-labelledby="tst-h">
+  <div class="container">
+    <div class="sh sr">
+      <div class="eyebrow"><div class="ey-dot">◆</div>Client Stories</div>
+      <h2 id="tst-h">Real Outcomes. Real Partnerships.</h2>
+      <p>Here's why the best technology companies trust JPIT Staffing as their growth partner.</p>
+    </div>
+    <div class="tsg">
+      <div class="tcard sr d1">
+        <div class="tct"><div class="tcs">★★★★★</div><div class="tcl">FE</div></div>
+        <p class="tcq">JPIT placed a senior cloud architect within 48 hours of our brief. Fully vetted, culture-matched, and one of our most impactful hires. We've now used them for 12 placements without a single miss.</p>
+        <div class="tca"><div class="tca-av" style="background:linear-gradient(135deg,#FF6B2B,#FF9A5A)">MR</div><div><div class="tca-name">Michael Rodriguez</div><div class="tca-role">CTO · FinEdge Technologies, NJ</div></div></div>
+      </div>
+      <div class="tcard sr d2">
+        <div class="tct"><div class="tcs">★★★★★</div><div class="tcl">NS</div></div>
+        <p class="tcq">Their SEO team doubled our organic traffic in 4 months. What sets JPIT apart is how their digital and staffing teams collaborate — we got a dev team and an SEO strategy from one call.</p>
+        <div class="tca"><div class="tca-av" style="background:linear-gradient(135deg,#1A1A2E,#3D3D6E)">SP</div><div><div class="tca-name">Sarah Patel</div><div class="tca-role">VP Marketing · NovaSystems, CA</div></div></div>
+      </div>
+      <div class="tcard sr d3">
+        <div class="tct"><div class="tcs">★★★★★</div><div class="tcl">LL</div></div>
+        <p class="tcq">JPIT scaled our DevOps team from 3 to 18 engineers during our Series B. They understand startup pace. They're not a vendor — they're a genuine growth partner who shows up when it counts.</p>
+        <div class="tca"><div class="tca-av" style="background:linear-gradient(135deg,#10B981,#34D399)">AK</div><div><div class="tca-name">Alex Kim</div><div class="tca-role">Head of Engineering · Lumen Labs</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== BLOG ===== -->
+<section id="blog" class="sec" aria-labelledby="blg-h">
+  <div class="container">
+    <div class="sh sr">
+      <div class="eyebrow"><div class="ey-dot">◆</div>Insights &amp; Blog</div>
+      <h2 id="blg-h">Expert Knowledge, Completely Free</h2>
+      <p>Hiring guides, tech trends, SEO playbooks, and staffing insights from the JPIT team.</p>
+    </div>
+    <div class="bg">
+      <article class="bc sr d1">
+        <div class="bt" style="background:linear-gradient(135deg,#FFF0E8,#FFDCC8)">🧠<span class="bcat">IT Staffing</span></div>
+        <div class="bb">
+          <div class="bm"><span>Mar 20, 2025</span><span>·</span><span style="color:var(--brand);font-weight:600">6 min read</span></div>
+          <h3>The 10 Most In-Demand IT Skills Hiring Managers Can't Find in 2025</h3>
+          <p>The talent gap is widening fast. Here's what skills command premium salaries and why companies keep missing out.</p>
+          <span class="bl">Read Article →</span>
+        </div>
+      </article>
+      <article class="bc sr d2">
+        <div class="bt" style="background:linear-gradient(135deg,#EEF2FF,#DDE4FF)">📈<span class="bcat">Digital Marketing</span></div>
+        <div class="bb">
+          <div class="bm"><span>Mar 12, 2025</span><span>·</span><span style="color:var(--brand);font-weight:600">5 min read</span></div>
+          <h3>Why B2B Tech Companies Are Winning With LinkedIn SEO in 2025</h3>
+          <p>Organic LinkedIn reach is 6× more effective for tech B2B than any other channel. Here's the exact playbook.</p>
+          <span class="bl">Read Article →</span>
+        </div>
+      </article>
+      <article class="bc sr d3">
+        <div class="bt" style="background:linear-gradient(135deg,#ECFDF5,#D1FAE5)">🤖<span class="bcat">AI &amp; Future</span></div>
+        <div class="bb">
+          <div class="bm"><span>Mar 5, 2025</span><span>·</span><span style="color:var(--brand);font-weight:600">7 min read</span></div>
+          <h3>How AI Is Reshaping IT Staffing — What Every CTO Should Know</h3>
+          <p>AI screening tools reduce time-to-hire by 60%, but human judgment still wins where it matters most.</p>
+          <span class="bl">Read Article →</span>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="sr">
+      <a href="#" class="btn btn-outline">View All Articles →</a>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== CTA + CONTACT ===== -->
+<section id="cta" class="sec" aria-label="Contact">
+  <div class="container">
+    <div class="ctac">
+      <div class="ctl sl">
+        <div class="eyebrow" style="background:rgba(255,107,43,.12);border-color:rgba(255,107,43,.22)"><div class="ey-dot">◆</div>Get Started</div>
+        <h2 style="margin-top:16px">Ready to Build, Hire &amp; Grow?</h2>
+        <p>Tell us your challenge — staffing, software, SEO, or BPO. We'll send you a tailored strategy within 24 hours, no commitment needed.</p>
+        <div class="cacts">
+          <a href="#" class="btn btn-brand btn-lg">Free Strategy Call <span class="ai">→</span></a>
+          <a href="#" class="btn btn-white btn-lg">Submit Job Brief</a>
+        </div>
+        <div class="cch">
+          <div class="cci">No setup fees or hidden costs</div>
+          <div class="cci">Qualified shortlist in under 72 hours</div>
+          <div class="cci">US &amp; India teams for round-the-clock delivery</div>
+          <div class="cci">90-day satisfaction guarantee on placements</div>
+        </div>
+      </div>
+      <div class="cfc sr2">
+        <div class="cft">Send Us a Message</div>
+        <form id="cf" novalidate>
+          <div class="cfr">
+            <div class="cfg"><label for="fn">First Name *</label><input type="text" id="fn" placeholder="John" required autocomplete="given-name"/></div>
+            <div class="cfg"><label for="ln">Last Name *</label><input type="text" id="ln" placeholder="Doe" required autocomplete="family-name"/></div>
+          </div>
+          <div class="cfg"><label for="em">Work Email *</label><input type="email" id="em" placeholder="john@company.com" required autocomplete="email"/></div>
+          <div class="cfg"><label for="co">Company</label><input type="text" id="co" placeholder="ACME Corp" autocomplete="organization"/></div>
+          <div class="cfg">
+            <label for="sv">Service Needed</label>
+            <select id="sv">
+              <option value="">Select a service...</option>
+              <option>IT Staffing &amp; Recruitment</option>
+              <option>Custom Software Development</option>
+              <option>SEO &amp; Digital Marketing</option>
+              <option>Cybersecurity</option>
+              <option>Cloud Solutions</option>
+              <option>BPO &amp; Business Support</option>
+              <option>Website Revamping</option>
+              <option>Other / Multiple</option>
+            </select>
+          </div>
+          <div class="cfg"><label for="msg">Message *</label><textarea id="msg" placeholder="Tell us about your project or staffing needs..." required></textarea></div>
+          <button type="submit" class="btn btn-brand cfs">Send Message <span class="ai">→</span></button>
+          <div class="cfok" id="cfok" role="alert">✅ Message sent! We'll respond within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== FOOTER ===== -->
+<footer id="footer" aria-label="Footer">
+  <div class="container">
+    <div class="fg">
+      <div class="fb">
+        <div class="logo">
+          <div class="lb"><div class="lbi">JP</div></div>
+          <div>
+            <div class="lt">JPIT <span>Staffing</span></div>
+            <small class="lt small" style="color:rgba(255,255,255,.28)">IT Talent · Software · Digital</small>
+          </div>
+        </div>
+        <p>Bridging elite IT talent and world-class technology services with ambitious companies worldwide. Founded 2021 · Wyoming, USA.</p>
+        <div class="soc">
+          <a href="#" class="sa" aria-label="LinkedIn">in</a>
+          <a href="#" class="sa" aria-label="Twitter">𝕏</a>
+          <a href="#" class="sa" aria-label="Facebook">f</a>
+          <a href="#" class="sa" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+      <div class="fc"><h4>Services</h4>
+        <ul class="fl"><li><a href="#services">IT Staffing</a></li><li><a href="#services">Software Dev</a></li><li><a href="#services">SEO &amp; Marketing</a></li><li><a href="#services">Cybersecurity</a></li><li><a href="#services">Cloud Solutions</a></li><li><a href="#services">BPO Services</a></li></ul>
+      </div>
+      <div class="fc"><h4>Company</h4>
+        <ul class="fl"><li><a href="#about">About Us</a></li><li><a href="#talent">Find Talent</a></li><li><a href="#testi">Case Studies</a></li><li><a href="#blog">Blog</a></li><li><a href="#cta">Careers</a></li><li><a href="#cta">Contact</a></li></ul>
+      </div>
+      <div class="fc"><h4>Contact</h4>
+        <ul class="fl"><li><a href="mailto:info@jpitstaffing.com">info@jpitstaffing.com</a></li><li><a href="#">+1 (800) 555-JPIT</a></li><li><a href="#">Wyoming, USA 🇺🇸</a></li><li><a href="#">Pune, India 🇮🇳</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li></ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <p>© 2025 JPIT Staffing Inc. All rights reserved.</p>
+      <div class="fbadges"><span class="fbd">ISO 27001</span><span class="fbd">SOC 2</span><span class="fbd">GDPR</span><span class="fbd">NASSCOM</span></div>
+    </div>
+  </div>
+</footer>
+ 
+<!-- ===== CHATBOT ===== -->
+<button id="cbb" onclick="toggleCB()" aria-label="Chat assistant">💬</button>
+<div id="cbp" role="dialog" aria-label="JPIT Chat">
+  <div class="cbh"><div class="cbha">🤖</div><div><strong>JPIT Assistant</strong><small>● Online · Instant replies</small></div></div>
+  <div class="cbms" id="cbms"><div class="cbm b">👋 Hi! I'm JPIT Assistant. Ask about IT staffing, software dev, digital marketing, or pricing!</div></div>
+  <div class="cbir"><input type="text" id="cbi" placeholder="Ask something..." onkeypress="if(event.key==='Enter')sendCB()"/><button onclick="sendCB()">→</button></div>
+</div>
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+ 
+<script>
+/* Navbar */
+const nav=document.getElementById('nav'),btt=document.getElementById('btt');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('sc',scrollY>50);
+  btt.classList.toggle('show',scrollY>400);
+  document.querySelectorAll('section[id]').forEach(s=>{
+    const r=s.getBoundingClientRect();
+    if(r.top<=120&&r.bottom>120){
+      document.querySelectorAll('.nl-a').forEach(l=>l.classList.remove('active'));
+      const a=document.querySelector(`.nl-a[href="#${s.id}"]`);
+      if(a)a.classList.add('active');
+    }
+  });
+},{passive:true});
+ 
+/* Burger */
+const burg=document.getElementById('burg'),mob=document.getElementById('mob');
+burg.addEventListener('click',()=>{const o=mob.classList.toggle('open');burg.classList.toggle('open',o);burg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
+function cm(){mob.classList.remove('open');burg.classList.remove('open');burg.setAttribute('aria-expanded',false);document.body.style.overflow=''}
+ 
+/* Services tabs */
+function st(id,el){
+  document.querySelectorAll('.sni').forEach(n=>n.classList.remove('on'));
+  document.querySelectorAll('.sp').forEach(p=>p.classList.remove('on'));
+  el.classList.add('on');
+  const panel=document.getElementById(id);
+  panel.classList.add('on');
+  panel.querySelectorAll('.sr,.sl,.sr2').forEach(e=>{e.classList.remove('in');setTimeout(()=>e.classList.add('in'),60)});
+}
+ 
+/* Scroll reveal */
+const ro=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.sr,.sl,.sr2').forEach(el=>ro.observe(el));
+ 
+/* Chart bar animation */
+const co=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.cb').forEach((b,i)=>{b.style.animationDelay=(i*.07)+'s'});co.unobserve(e.target)}})},{threshold:.3});
+const dcb=document.getElementById('dcb');if(dcb)co.observe(dcb);
+ 
+/* Process steps animation */
+const po=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.pi').forEach((p,i)=>{setTimeout(()=>p.classList.add('done'),i*150)});po.unobserve(e.target)}})},{threshold:.4});
+const pss=document.getElementById('pss');
+if(pss){pss.querySelectorAll('.pi').forEach(p=>p.classList.remove('done'));po.observe(pss)}
+ 
+/* Contact form */
+document.getElementById('cf').addEventListener('submit',function(e){
+  e.preventDefault();
+  const req=this.querySelectorAll('[required]');
+  let ok=true;
+  req.forEach(f=>{if(!f.value.trim()){f.style.borderColor='#EF4444';ok=false}else f.style.borderColor=''});
+  if(!ok)return;
+  const b=this.querySelector('button[type=submit]');
+  const orig=b.innerHTML;
+  b.innerHTML='⟳ Sending…';b.disabled=true;
+  setTimeout(()=>{
+    document.getElementById('cfok').style.display='block';
+    b.innerHTML='✓ Sent!';
+    this.reset();
+    setTimeout(()=>{document.getElementById('cfok').style.display='none';b.innerHTML=orig;b.disabled=false},5000);
+  },1500);
+});
+ 
+/* Chatbot */
+const cbrep={
+  staffing:'We specialise in placing IT professionals — developers, architects, data engineers, cloud experts and more. Contract, permanent, or C2H. Want to submit a brief?',
+  software:'Our software team handles custom development, app modernisation, testing & QA, and DevOps. What are you building?',
+  seo:'Our SEO service covers technical SEO, content strategy, and backlink building. Clients typically see 2–3× organic growth within 90 days.',
+  marketing:'We offer SEO, social media, email & SMS campaigns, lead generation, and website revamping — all data-driven.',
+  price:'Pricing is custom based on scope. Book a free 30-min consultation for a full quote at no cost!',
+  contact:'Email us at info@jpitstaffing.com or fill the contact form on this page. We respond within 24 hours.',
+  demo:'Great! Fill in the contact form on this page — our team will schedule a demo at your convenience.',
+  bpo:'Our BPO covers data entry, customer support, back-office operations, and admin workflows — cost-effective offshore delivery.',
+  default:'Thanks for reaching out! For detailed help, please email info@jpitstaffing.com or use the contact form below.'
+};
+function toggleCB(){document.getElementById('cbp').classList.toggle('open')}
+function sendCB(){
+  const i=document.getElementById('cbi');const t=i.value.trim();if(!t)return;
+  const b=document.getElementById('cbms');
+  b.innerHTML+=`<div class="cbm u">${t}</div>`;
+  i.value='';
+  const low=t.toLowerCase();let rep=cbrep.default;
+  for(const[k,v]of Object.entries(cbrep)){if(low.includes(k)){rep=v;break}}
+  setTimeout(()=>{b.innerHTML+=`<div class="cbm b">${rep}</div>`;b.scrollTop=b.scrollHeight},700);
+  b.scrollTop=b.scrollHeight;
+}
+document.getElementById('cbi').addEventListener('keypress',e=>{if(e.key==='Enter')sendCB()});
+ 
+/* Smooth scroll */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const id=a.getAttribute('href').slice(1);const el=document.getElementById(id);
+    if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'})}
+  });
+});
+</script>
+</body>
+</html>
+ 
